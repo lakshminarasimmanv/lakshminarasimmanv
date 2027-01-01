@@ -14,8 +14,6 @@ Leading the forefront of machine learning innovation with a focus on computer vi
 
 💡 Committed to pushing the boundaries of what's possible in machine learning, I am dedicated to driving transformative advancements that shape the future of AI. Let's collaborate on building the next generation of intelligent systems.
 
-- 📝 I regularly write articles on [narasimmantech.com](www.narasimmantech.com)
-
 - 📫 How to reach me **lakshminarasimman.v17@gmail.com**
 
 ## **Follow me on:**
